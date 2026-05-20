@@ -28,14 +28,12 @@ Zone mapping: NYC TLC taxi zone shapefiles (263 zones mapped to borough)
 
 ## ⚙️ Methodology
 **Step 1: Data Cleaning & Feature Engineering**
-
 - Removed trips with zero or negative duration
 - Computed driver_revenue = fare amount + tip amount
 - Computed revenue_per_hour = driver revenue ÷ trip duration (hours)
 - Extracted pickup hour, weekday, and zone from each record
 
 **Step 2: Sarah's Schedule Filter**
-
 Trips outside Sarah's working hours were excluded before analysis:
 | Day | Working Hours |
 | -------- | -------- |
@@ -47,20 +45,17 @@ Trips outside Sarah's working hours were excluded before analysis:
 For Monday–Wednesday, only trips completing before 2:00 PM (or before 2:30 PM if already in Manhattan) were included, ensuring Sarah is never stranded across town at pickup time.
 
 **Step 3: Zone-Hour Aggregation**
-
 For every combination of zone × weekday × hour, we calculated:
 - avg_efficiency: mean revenue per hour across all trips starting in that zone
 - trip_count: total number of trips (proxy for passenger demand)
 - avg_duration: mean trip duration in hours
 
 **Step 4: Percentile Ranking**
-
 Within each weekday-hour slice, every zone was ranked by both metrics using percentile scoring:
 - trip_count_percentile: where this zone ranks for demand vs all others at this time
 - efficiency_percentile: where this zone ranks for earning rate vs all others at this time
 
 **Step 5: Zone Efficiency Matrix (2×2 Tier System)**
-
 Zones in the top 25th percentile on a metric are classified as "high" for that dimension:
 | | High Efficiency | Low Efficiency |
 | --------| -------- | -------- |
@@ -68,33 +63,27 @@ Zones in the top 25th percentile on a metric are classified as "high" for that d
 | Low Demand | 🟡 Yellow — Efficient but quieter | 🔴 Red — Avoid if possible |
 
 **Step 6 — Monday–Wednesday Afternoon Filtering**
-
 After 2:00 PM on Mon/Wed/Thu, non-Manhattan zones are removed from the recommendation pool entirely, nudging Sarah back towards Manhattan for short-return trips before her 3:00 PM pickup.
 
 ## 📱 App Features & How to Use
 ### Step-by-Step Guide
 
 **1. Select Date & Time**
-
 Use the date and time pickers to set when Sarah wants to start driving. The app will load the zone tier map for that exact weekday and hour.
 
 **2. Find My Location**
-
 Click "Find My Location" — on first use, allow the browser to access your location. Sarah's current position appears as a blue dot on the map, surrounded by a transparent circle representing a 5 km radius.
 
 **3. Read the Zone Colour Guide**
-
 The map is colour-coded using the Zone Efficiency Matrix (see above). A legend is shown on-screen for quick reference.
 
 **4. View Contextual Info** 
-
 Based on the selected time and Sarah's location, the app displays:
 - Distance from home and school
 - Whether Sarah is in a school-pickup constrained window
 - Whether safety restrictions are active
 
 **5. Get Your Top 3 Recommendations**
-
 The app highlights the **3 best zones** for Sarah to head to right now — chosen by combining tier classification, proximity to her current location, and her active constraints. Click on a recommended zone marker to see the distance and estimated earnings info.
 
 ⚠️ **After 8:00 PM — Safety Mode**
