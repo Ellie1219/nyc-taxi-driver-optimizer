@@ -6,7 +6,7 @@ R Shiny app that recommends optimal NYC taxi zones by hour using 2024–2025 TLC
 
 ## 📌 Project Overview
 This app was built to help NYC taxi drivers make smarter decisions about where to pick up passengers at any given time of day and day of the week. Rather than relying on intuition, the app analyses over a year of real NYC TLC trip data to surface zones that offer the best combination of passenger demand and earning efficiency.
-The app was designed around a persona — Sarah, a taxi driver navigating real-world constraints including family responsibilities, New York taxi regulations, and personal safety — to ensure the recommendations are practical, not just data-driven.
+The app was designed around a persona — Sarah, a taxi driver navigating real-world constraints, including family responsibilities, New York taxi regulations, and personal safety — to ensure the recommendations are practical, not just data-driven.
 
 ## 🎯 The Problem
 NYC has 263 taxi zones. At any given hour, some zones are packed with passengers and yield strong earnings, while others are quiet and inefficient. A driver who makes the wrong call can waste 30–60 minutes repositioning with no fare. This app removes that guesswork.
@@ -16,7 +16,7 @@ Sarah is a NYC yellow taxi driver with the following real-world constraints buil
 | Constraint | Detail |
 | -------- | -------- |
 | School pickup| Monday–Wednesday: must be in Manhattan by 3:00 PM to pick up her child |
-| Safety | Avoids high-crime zones after 8:00 PM |
+| Safety | Avoids high crime zones after 8:00 PM |
 | Work hours | Based on NYC Taxi & Limousine Commission (TLC) legal shift limits |
 | Days off | Does not work Sundays |
 
@@ -62,8 +62,8 @@ Zones in the top 25th percentile on a metric are classified as "high" for that d
 | High Demand | 🟢 Green — Best zones (go here first) | 🟠 Orange — Busy but lower earnings |
 | Low Demand | 🟡 Yellow — Efficient but quieter | 🔴 Red — Avoid if possible |
 
-**Step 6 — Monday–Wednesday Afternoon Filtering**
-After 2:00 PM on Mon/Wed/Thu, non-Manhattan zones are removed from the recommendation pool entirely, nudging Sarah back towards Manhattan for short-return trips before her 3:00 PM pickup.
+**Step 6: Monday–Wednesday Afternoon Filtering**
+After 2:00 PM on Mon/Wed/Thu, non-Manhattan zones are removed from the recommendation pool entirely, nudging Sarah back towards Manhattan for short return trips before her 3:00 PM pickup.
 
 ## 📱 App Features & How to Use
 ### Step-by-Step Guide
