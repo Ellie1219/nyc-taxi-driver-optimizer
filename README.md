@@ -92,6 +92,5 @@ Zones classified as high-crime areas (based on NYC crime data) are shaded purple
 📅 **Mon–Wed After 2:00 PM — Manhattan Mode**
 The map automatically narrows to show only Manhattan zones, guiding Sarah to take short local trips so she can make the 3:00 PM school pickup without rushing across boroughs.
  
-**Academic Context**
+### 🎓 Academic Context
 Built as a school project for the Master of Business Analytics program of Melbourne Business School, 2026.
-The project simulates a real-world business analytics brief: given a rich operational dataset, design a decision-support tool that is practically useful for an end user with specific, human constraints — not just technically correct.
