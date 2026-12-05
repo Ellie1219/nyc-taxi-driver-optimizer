@@ -2,7 +2,7 @@
 
 **A shift-planning app for one NYC driver, built on 2 years of trip data and then tested on 7.8 million trips it had never seen.**
 
-**[Open the live app](https://qk8144-ellie-feng.shinyapps.io/sarah-smartshift/)** · **[1-page memo (PDF)](docs/memo.pdf)** · R Shiny · Python · 37M trips (Nov 2023 – Nov 2025) · validated on Mar–Apr 2026
+**[Open the live app](https://qk8144-ellie-feng.shinyapps.io/sarah-smartshift/)** · R Shiny · Python · 37M trips (Nov 2023 – Nov 2025) · validated on Mar–Apr 2026
 
 <img width="1417" alt="App: colour-coded zone map with the top 3 nearby zones" src="https://github.com/user-attachments/assets/70e87679-b708-4ed9-a12b-739135ab2fcb" />
 
@@ -115,7 +115,6 @@ NYC TLC trip records ─▶ clean (bad timestamps, zero distance, speeds > 100 m
 | `notebooks/03_zone_scoring` | Sarah's schedule filter and the original zone scoring |
 | `notebooks/04_validation_and_metric_fix` | Backtest on Mar–Apr 2026, metric diagnosis and fix, repositioning check |
 | `src/zone_pipeline.py` | Reusable pipeline: `build` the table from raw files, `backtest` it on new months |
-| `docs/memo.pdf` | One-page memo with findings and recommendations |
 | `data/` | Zone lookup; raw TLC files go in `data/raw/` (not stored in the repo) |
 
 ## Run it
