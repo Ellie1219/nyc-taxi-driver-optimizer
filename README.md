@@ -14,10 +14,6 @@ NYC has 263 taxi zones. At any hour, a few of them have plenty of passengers *an
 
 The user is a persona, Sarah. She drives Monday to Saturday, has to be in Manhattan by 3 PM on Monday to Wednesday for school pickup, and avoids high-crime areas after 8 PM.
 
-## My role
-
-This was a group assignment in the Master of Business Analytics at Melbourne Business School (2026). I came up with the app concept and built the data pipeline, the zone scoring method and the full Shiny app. My teammates helped with background research at the start.
-
 ## Approach
 
 1. **Cleaning** ([01_data_cleaning](notebooks/01_data_cleaning.ipynb)). I removed impossible trips (drop-off before pickup, zero distance, no passengers, trips over 10 hours, average speed over 100 mph) and kept fare + tip as driver revenue.
@@ -87,3 +83,7 @@ images/       README charts
 ```
 
 Data: NYC Taxi & Limousine Commission trip records and taxi zone shapefile (public).
+
+---
+
+*Group assignment, Master of Business Analytics, Melbourne Business School (2026). I designed and built the data pipeline, zone scoring and Shiny app; teammates contributed early background research.*
