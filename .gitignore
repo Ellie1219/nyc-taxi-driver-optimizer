@@ -7,3 +7,4 @@ rsconnect/
 *.parquet
 data/raw/
 output/
+__pycache__/
