@@ -6,3 +6,4 @@
 rsconnect/
 *.parquet
 data/raw/
+output/
