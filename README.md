@@ -134,6 +134,3 @@ python src/zone_pipeline.py backtest data/raw/holdout/*.parquet
 
 Raw monthly files: [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) (Yellow Taxi, Parquet).
 
----
-
-*Group project, Master of Business Analytics, Melbourne Business School (2026). I designed and built the data pipeline, zone scoring and Shiny app; teammates contributed early background research. The 2026 validation and metric fix were added afterwards.*
