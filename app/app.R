@@ -387,7 +387,7 @@ server <- function(input, output, session) {
     school_icon <- makeEmojiIcon("🏫")
     
     leaflet() %>% 
-      addProviderTiles(providers$CartoDB.PositronNoLabels) %>% 
+      addProviderTiles(providers$Esri.WorldGrayCanvas) %>% 
       setView(lng = -73.9712, lat = 40.7831, zoom = 11) %>%
       
       # 🏡 Add Home
